@@ -1,0 +1,117 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap");
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #6f42c1, #b56dff);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+    color: white;
+}
+
+.title {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* MAIN CARD */
+.card {
+    width: 360px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(14px);
+    border-radius: 22px;
+    padding: 30px;
+    /* FIX: Adds perfect internal padding */
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+    /* FIX: Prevents input overflow */
+}
+
+/* LABEL + INPUT GROUP */
+.field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+    /* FIXED spacing */
+}
+
+label {
+    font-size: 15px;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+/* INPUTS + DROPDOWNS */
+input,
+select {
+    padding: 14px;
+    /* FIX: Better padding */
+    width: 100%;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    box-sizing: border-box;
+    margin-top: 6px;
+    color: #333;
+}
+
+/* FROM - SWAP - TO ROW */
+.currency-section {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    /* FIX: Perfect spacing */
+}
+
+/* SWAP BUTTON */
+.swap-btn {
+    padding: 10px 14px;
+    border: none;
+    color: #333;
+    background: #ffcc00;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.swap-btn:hover {
+    background: #e6b800;
+}
+
+/* CONVERT BUTTON */
+.convert-btn {
+    width: 100%;
+    padding: 16px;
+    margin-top: 10px;
+    border: none;
+    background: #ffbe0b;
+    border-radius: 14px;
+    color: #333;
+    font-size: 19px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.convert-btn:hover {
+    background: #ffaa00;
+}
+
+/* RESULT BOX */
+.result-box {
+    margin-top: 18px;
+    padding: 16px;
+    background: rgba(0, 0, 0, 0.25);
+    border-radius: 14px;
+    font-size: 18px;
+    text-align: center;
+    color: #fff;
+}
